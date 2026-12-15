@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Ayush17514/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Ayush17514/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ayush17514/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0455-assign-cookies](https://github.com/Ayush17514/DSA/tree/master/0455-assign-cookies) |
 | [0733-flood-fill](https://github.com/Ayush17514/DSA/tree/master/0733-flood-fill) |
 | [0973-k-closest-points-to-origin](https://github.com/Ayush17514/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Ayush17514/DSA/tree/master/1046-last-stone-weight) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Ayush17514/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Ayush17514/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ayush17514/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0455-assign-cookies](https://github.com/Ayush17514/DSA/tree/master/0455-assign-cookies) |
 | [0973-k-closest-points-to-origin](https://github.com/Ayush17514/DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Ayush17514/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Ayush17514/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Ayush17514/DSA/tree/master/0015-3sum) |
+| [0455-assign-cookies](https://github.com/Ayush17514/DSA/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -137,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ayush17514/DSA/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/Ayush17514/DSA/tree/master/0455-assign-cookies) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Ayush17514/DSA/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Geometry
 |  |
@@ -174,4 +178,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Ayush17514/DSA/tree/master/0841-keys-and-rooms) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Ayush17514/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
